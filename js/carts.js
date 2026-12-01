@@ -79,7 +79,7 @@ function calculateTotalPrice(products) {
   }, 0);
 
   priceCard.innerHTML = `
-    <h2>Total Price: $${totalPrice.toFixed(2)}</h2>
+    <h2>Total Price: ${totalPrice.toFixed(2)} EGP</h2>
   `;
 }
 
