@@ -1,3 +1,4 @@
+
 /* products view  */
 /* =========================  slider ====================== */
 
@@ -413,7 +414,7 @@ drawCartPreview();
 
 // Add To Cart
 function addToCart(id, btn) {
-  if (!loggedInUser.firstName) {
+  if (!loggedInUser || !loggedInUser.firstName) {
     window.location.href = "login.html";
     return;
   }
@@ -466,7 +467,7 @@ function opencart() {
 let addfavItem = JSON.parse(localStorage.getItem("favoriteProducts")) || [];
 
 function addToFav(id, icon) {
-  if (!loggedInUser.firstName) {
+  if (!loggedInUser || !loggedInUser.firstName) {
     window.location.href = "login.html";
     return;
   }
