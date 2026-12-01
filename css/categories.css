@@ -1,0 +1,236 @@
+
+.categories {
+    background-color: #F8F5EF;
+    overflow: hidden;
+}
+
+.categories_container {
+    width: 100%;
+    min-height: 600px;
+    margin: auto;
+    padding-bottom: 30px;
+}
+
+.categories_container h2 {
+    text-align: center;
+    font-size: 35px;
+    padding-top: 40px;
+    font-weight: bold;
+    font-style: italic;
+    color: #3F3A3A;
+}
+
+.categories_container p {
+    text-align: center;
+    font-size: 24px;
+    margin-top: 10px;
+    font-style: italic;
+    color: #6B705C;
+}
+
+/* Slider Container */
+
+.categories_list {
+    position: relative;
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Viewport */
+
+.categories_viewport {
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Track */
+
+.categories_track {
+    display: flex;
+    gap: 20px;
+    transition: transform 0.5s ease;
+}
+
+/* Category Card */
+
+.categories_track .category {
+    flex: 0 0 calc((100% - 60px) / 4);
+    height: 380px;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: #DCC9B6;
+    box-shadow: 0 4px 10px rgba(63, 58, 58, 0.12);
+}
+
+/* Image */
+
+.category img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+/* Hover Image */
+
+.category:hover img {
+    transform: scale(1.1);
+}
+
+/* Category Name */
+
+.category h3 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 10px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.8)
+    );
+
+    transform: translateY(100%);
+    transition: transform 0.4s ease;
+}
+
+/* Show Name on Hover */
+
+.category:hover h3 {
+    transform: translateY(0);
+}
+
+/* Arrows */
+
+.categories_list .catg-icon {
+    flex-shrink: 0;
+    font-size: 35px;
+    color: #A68B74;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.categories_list .catg-icon:hover {
+    color: #6B705C;
+}
+
+/* Large screens */
+
+@media (max-width: 1200px) {
+    .categories_list {
+        width: 95%;
+    }
+
+    .categories_track .category {
+        flex: 0 0 calc((100% - 40px) / 3);
+    }
+}
+
+/* Tablets */
+
+@media (max-width: 992px) {
+    .categories_container h2 {
+        font-size: 30px;
+    }
+
+    .categories_container p {
+        font-size: 19px;
+        padding: 0 20px;
+    }
+
+    .categories_track .category {
+        flex: 0 0 calc((100% - 20px) / 2);
+        height: 350px;
+    }
+
+    .categories_list .catg-icon {
+        font-size: 28px;
+    }
+}
+
+/* Small tablets & large phones */
+
+@media (max-width: 768px) {
+    .categories_container {
+        min-height: auto;
+    }
+
+    .categories_container h2 {
+        font-size: 28px;
+        padding-top: 30px;
+    }
+
+    .categories_container p {
+        font-size: 17px;
+        line-height: 1.6;
+        padding: 0 15px;
+    }
+
+    .categories_list {
+        width: 96%;
+        gap: 10px;
+        margin: 30px auto;
+    }
+
+    .categories_track .category {
+        height: 350px;
+    }
+
+    .categories_list .catg-icon {
+        font-size: 23px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+    .categories_container h2 {
+        font-size: 25px;
+    }
+
+    .categories_container p {
+        font-size: 15px;
+    }
+
+    .categories_list {
+        width: 100%;
+        gap: 8px;
+    }
+
+    .categories_track .category {
+        flex: 0 0 100%;
+        height: 300px;
+    }
+
+    .categories_list .catg-icon {
+        font-size: 20px;
+    }
+
+    .categories_track {
+        gap: 10px;
+    }
+}
+
+/* Very small screens */
+
+@media (max-width: 400px) {
+    .categories_container h2 {
+        font-size: 23px;
+    }
+
+    .categories_track .category {
+        height: 260px;
+    }
+
+    .categories_list .catg-icon {
+        font-size: 20px;
+    }
+}
+

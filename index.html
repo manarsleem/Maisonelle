@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maisonelle</title>
+    <link
+      rel="shortcut icon"
+      href="https://i.postimg.cc/50ynvVsR/Maisonelle-Logo.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="css/all.css" />
+    <link rel="stylesheet" href="css/home.css" />
+    <link rel="stylesheet" href="css/categories.css" />
+    <link rel="stylesheet" href="css/products.css" />
+    <link rel="stylesheet" href="css/choosenus.css" />
+    <link rel="stylesheet" href="css/about.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+  </head>
+  <body>
+    <!-- navbar -->
+    <header>
+      <nav>
+        <div class="navbar">
+          <a href="index.html">
+            <img
+              src="https://i.postimg.cc/P5MgQdQc/Maisonelle-Logo-Photoroom.png"
+              alt="Maisonelle Logo"
+              class="logo"
+              width="200px"
+              height="80px"
+            />
+          </a>
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#Categories">Categories</a></li>
+            <li><a href="#Shop">Shop</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <ul class="nav-icons">
+            <li>
+              <a href="register.html"> Register</a>
+            </li>
+            <li><span> | </span></li>
+            <li>
+              <a href="login.html"> LogIn</a>
+            </li>
+          </ul>
+
+          <ul id="user_info">
+            <li><a href="#" id="user"></a></li>
+            <li class="shopping_cart">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <span class="badge"></span>
+
+              <div class="carts_products">
+                <div></div>
+                <a href="cart.html">View All Products</a>
+              </div>
+            </li>
+            <li><a href="#" id="logout">Log_Out</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Home Section -->
+    <main class="homePage" id="home">
+      <div class="home-container">
+        <div class="home-overlay">
+          <div class="home-content">
+            <p>WELCOME TO MAISONELLE</p>
+            <h2>Make Your Home a Beautiful Story</h2>
+            <p>
+              Discover timeless furniture and elegant home décor pieces that
+              bring warmth, comfort, and beauty to every corner of your home.
+            </p>
+            <button class="home-btn">
+              <a href="#Categories">
+                Explore Collection <i class="fa-solid fa-arrow-right-long"></i
+              ></a>
+            </button>
+            <button class="home-btn">
+              <a href="#Shop">
+                Shop Now <i class="fa-solid fa-arrow-right-long"></i
+              ></a>
+            </button>
+          </div>
+          <!-- home content -->
+        </div>
+        <!-- home overlay -->
+      </div>
+      <!-- home container-->
+    </main>
+
+    <!-- Categories Section -->
+    <section class="categories" id="Categories">
+      <div class="categories_container">
+        <h2>Explore Our Collections</h2>
+        <p>
+          Find the perfect pieces to express your style and transform your
+          space.
+        </p>
+        <div class="categories_list">
+          <i class="fa-solid fa-circle-left catg-icon prev"></i>
+
+          <div class="categories_viewport">
+            <div class="categories_track">
+              <div class="category">
+                <img src="https://i.postimg.cc/ryY7fhWc/living-room.avif" alt="Living Room" />
+                <h3>Living Room</h3>
+              </div>
+              <div class="category">
+                <img src="https://i.postimg.cc/qv2YM4FX/bed-room.webp" alt="Bedroom" />
+                <h3>Bedroom</h3>
+              </div>
+              <div class="category">
+                <img src="https://i.postimg.cc/Jhq2ZKMR/Lighting.webp" alt="Lighting" />
+                <h3>Lighting</h3>
+              </div>
+              <div class="category">
+                <img
+                  src="https://i.postimg.cc/sXHH0XMS/home-accessories.jpg"
+                  alt="Home Accessories"
+                />
+                <h3>Home Accessories</h3>
+              </div>
+              <div class="category">
+                <img src="https://i.postimg.cc/D0WpVTsZ/Furniture.jpg" alt="Furniture" />
+                <h3>Furniture</h3>
+              </div>
+              <div class="category">
+                <img src="https://i.postimg.cc/VsTHqJQb/Wall-Decor.jpg" alt="Wall Décor" />
+                <h3>Wall Décor</h3>
+              </div>
+              <!-- category -->
+            </div>
+            <!-- categories_track -->
+          </div>
+          <!-- categories_viewport -->
+          <i class="fa-solid fa-circle-right catg-icon next"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section  -->
+    <section class="products" id="Shop">
+      <div class="products_container">
+        <div class="product_search">
+          <select name="sproducts" id="sproducts">
+            <option value="pname" id="pname">Search By Product Name</option>
+            <option value="pcategory" id="pcategory">Search By Category</option>
+          </select>
+          <input
+            type="search"
+            name="Search"
+            id="inSearch"
+            placeholder="Search..."
+          />
+          <button class="sbtn">Search</button>
+        </div>
+
+        <div class="products_content">
+          <div class="products_cart">
+            <img src="images/product1.jpg" alt=" Product 1" />
+            <h2>Living room</h2>
+            <h3>Elegant Sofa</h3>
+            <p>$799</p>
+            <p>Elegant round mirror with a beautiful minimalist frame.</p>
+            <div class="shopitems">
+              <button class="add_to_cart added">Add To Cart</button>
+              <p><i class="fa-solid fa-heart"></i></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- why choose us -->
+    <section class="choosen_us">
+      <div class="choosen_us_container">
+        <div class="choosen_Content">
+          <div class="choosenImage">
+            <img src="https://i.postimg.cc/NFzhTD8X/Choosen-Image.jpg" alt="Choosen Image" />
+          </div>
+          <div class="choosen_Us">
+            <h2>Why Maisonelle ?</h2>
+            <p>
+              We believe that every detail matters when creating a home you love
+            </p>
+            <div class="choosen_us_items">
+              <div class="choosen_us_item">
+                <i class="fa-solid fa-couch"></i>
+                <h3>Timeless Designs</h3>
+                <p>Elegant pieces that never go out of style.</p>
+              </div>
+
+              <div class="choosen_us_item">
+                <i class="fa-solid fa-gem"></i>
+                <h3>Quality Selection</h3>
+                <p>A selected products for your everyday spaces.</p>
+              </div>
+
+              <div class="choosen_us_item">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <h3>Easy Shopping</h3>
+                <p>A simple and enjoyable shopping experience.</p>
+              </div>
+
+              <div class="choosen_us_item">
+                <i class="fa-solid fa-hand-holding-heart"></i>
+                <h3>Made for Your Home</h3>
+                <p>Find pieces that reflect your personal style.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="about_container">
+        <div class="about_content">
+          <h2>About Maisonelle</h2>
+          <p>
+            Maisonelle is a leading interior design company that specializes in
+            creating beautiful and functional spaces for residential and
+            commercial clients. Our team of experienced designers works closely
+            with clients to understand their vision and bring it to life through
+            innovative design solutions.
+          </p>
+          <p>
+            We believe that every space has the potential to be transformed into
+            something extraordinary, and we are committed to delivering
+            exceptional results that exceed our clients' expectations.
+          </p>
+          <button class="about-btn">
+            Discover Our Story <i class="fa-solid fa-arrow-right-long"></i>
+          </button>
+        </div>
+        <div class="about_image">
+          <img src="https://i.postimg.cc/sgSFQpMQ/about-image.jpg" alt="About Maisonelle" />
+        </div>
+      </div>
+    </section>
+    <!-- footer -->
+
+    <footer class="footer" id="contact">
+      <div class="footer-container">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <h2>Maisonelle<span>.</span></h2>
+
+          <p>
+            Creating beautiful spaces, one piece at a time. Discover furniture
+            that makes your house feel like home.
+          </p>
+
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Twitter">X</a>
+            <a href="#" aria-label="Pinterest">P</a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#Shop">Our Shop</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Service -->
+        <div class="footer-links">
+          <h3>Customer Service</h3>
+          <ul>
+            <li><a href="login.html">My Account</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="cart.html">My Favorites</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-contact">
+          <h3>Contact Us</h3>
+
+          <p>
+            <i class="fa-solid fa-envelope"></i>
+            info@maisonelle.com
+          </p>
+
+          <p>
+            <i class="fa-solid fa-phone"></i>
+            +20 100 000 0000
+          </p>
+
+          <p>
+            <i class="fa-solid fa-location-dot"></i>
+            Assiut, Egypt
+          </p>
+        </div>
+      </div>
+
+      <!-- Bottom Footer -->
+      <div class="footer-bottom">
+        <p>© 2026 Maisonelle. All Rights Reserved.</p>
+        <p>Designed with <span><i class="fa-solid fa-heart"></i></span> for beautiful homes.</p>
+      </div>
+    </footer>
+    <script src="js/user.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

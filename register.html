@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register Page</title>
+    <link rel="stylesheet" href="css/register.css" />
+    <link
+      rel="shortcut icon"
+      href="images/Maisonelle  Logo.png"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="navbar">
+          <a href="index.html">
+            <img
+              src="images/Maisonelle  Logo-Photoroom.png"
+              alt="logo"
+              class="logo"
+              width="200px"
+              height="80px"
+          /></a>
+
+          <ul class="nav-icons">
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <section class="signup-section">
+      <div class="signup-container">
+        <div class="signup-content">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBg1g9mIXUJ9JFZ0MDOQnlC-PENahNDB8AmIJ71k1afA&s=10"
+            alt="Maisonelle Interior"
+            class="signup-img"
+          />
+          <form class="signup-form">
+            <h2>Create Account</h2>
+            <p class="subtitle">MAKE YOUR HOME BEAUTIFUL</p>
+
+            <div class="name-inputs">
+              <input type="text" id="fname" placeholder="First Name" />
+              <input type="text" id="lname" placeholder="Last Name" />
+            </div>
+            <input type="email" placeholder="Enter your Email" id="email" />
+            <input
+              type="password"
+              placeholder="Enter your password"
+              id="password"
+            />
+
+            <button type="submit" id="sign_up">Sign Up</button>
+
+            <p>
+              Already have an account?
+              <a href="login.html">Sign In</a>
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <script src="js/register.js"></script>
+  </body>
+</html>

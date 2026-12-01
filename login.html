@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LogIn Page</title>
+    <link rel="stylesheet" href="css/login.css" />
+    <link
+      rel="shortcut icon"
+      href="images/Maisonelle  Logo.png"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="navbar">
+          <a href="index.html">
+            <img
+              src="images/Maisonelle  Logo-Photoroom.png"
+              alt="logo"
+              class="logo"
+              width="200px"
+              height="80px"
+          /></a>
+
+          <ul class="nav-icons">
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <section class="login-section">
+      <div class="login-container">
+        <div class="login-content">
+          <form class="login-form">
+            <h2>Welcome Back</h2>
+            <p class="subtitle">MAKE YOUR HOME BEAUTIFUL</p>
+
+            <input type="email" placeholder="Enter your Email" id="email" />
+            <input
+              type="password"
+              placeholder="Enter your password"
+              id="password"
+            />
+            <div class="remember-me">
+              <input type="checkbox" name="check" id="check" />
+              <label for="check">Remember me</label>
+            </div>                                                                                                                                                                    
+            <button type="submit" id="sign_in">Sign In</button>
+
+            <p>
+              Don't have an account?
+              <a href="register.html">Create Account</a>
+            </p>
+          </form>
+
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBg1g9mIXUJ9JFZ0MDOQnlC-PENahNDB8AmIJ71k1afA&s=10"
+            alt="Maisonelle Interior"
+            class="login-img"
+          />
+        </div>
+      </div>
+    </section>
+    <script src="js/user.js"></script>
+    <script src="js/login.js"></script>
+  </body>
+</html>
